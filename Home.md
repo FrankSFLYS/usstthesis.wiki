@@ -1,4 +1,4 @@
-# 欢迎进入 usstthesis Wiki!
+# 欢迎进入 `usstthesis` Wiki!
 
 &emsp;&emsp;在这里你可以了解到足够完成一篇毕业论文的 LaTeX 知识，并且利用 `usstthesis` 轻而易举地完成一篇排版标准的毕业论文而无需忍受 Word 的一些令人抓狂的功能。关于通用的 LaTeX 知识，你可以查阅[一份（不太）简短的 LaTeX 2e 介绍](http://mirrors.ctan.org/info/lshort/chinese/lshort-zh-cn.pdf)。
 
