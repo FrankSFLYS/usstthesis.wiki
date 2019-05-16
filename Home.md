@@ -6,3 +6,4 @@
 
 ## 目录
 ### [LaTeX 基本知识](https://github.com/FrankSFLYS/usstthesis/wiki/LaTeX-%E5%9F%BA%E6%9C%AC%E7%9F%A5%E8%AF%86)
+### [Hello, LaTeX](https://github.com/FrankSFLYS/usstthesis/wiki/Hello,-LaTeX)
