@@ -4,3 +4,5 @@
 
 &emsp;&emsp;然后从 [VSCode 官网](https://code.visualstudio.com/#alt-downloads) 下载 VSCode，建议下载 System Installer 版本，安装并打开，然后在左侧导航栏中点击 ![Extension](https://one.frank.xin/extension.png)，在 Search 栏中搜索 Chinese 并且点击 ![Install](https://img.shields.io/badge/-Install-brightgreen.svg) 下载简体中文语言包，然后搜索 latex workshop 并点击 ![Install](https://img.shields.io/badge/-Install-brightgreen.svg) 安装 LaTeX 语言支持。安装之后可能需要重启 VSCode，之后点击左下角的 ![齿轮](https://one.frank.xin/Setting.png)，选择 Settings，在上面的搜索栏中输入 Auto Build 搜索，找到 LaTeX-workshop > LaTeX > Auto Build: Run，将其改为 never，防止自动编译。   
 &emsp;&emsp;至此我们的环境就配置好了，按 `Ctrl` + `~` 可以在 VSCode 中呼出 Powershell 窗口，之后我们就在这里编译我们的文档。
+
+下一篇：[Hello, LaTeX](https://github.com/FrankSFLYS/usstthesis/wiki/Hello,-LaTeX)
