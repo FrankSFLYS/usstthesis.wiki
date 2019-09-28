@@ -13,3 +13,6 @@ Hello, \LaTeX{}。你好，\LaTeX{}。
 
 保存之后，按 `Ctrl`+`~` 打开终端，在终端中输入 `xelatex hello`，编译此文件。
 编译可能需要几秒至几十秒的时间，最后会在路径中生成很多 hello 开头的文件，在终端中输入 ./hello.pdf 即可打开查看生成的 pdf 文件，如果正常编译并且生成了可读的 pdf 文件，说明编译成功。
+
+---
+**注意** 如果使用 Adobe Acrobat 或者福昕 Foxit Reader 等支持标注的软件打开 PDF 查看，修改内容编译之后可能会提示“Cannot write into pdf”等错误，这是因为此类软件会锁定 PDF 文件，导致无法写入，你可以在编译的时候关闭 PDF 软件，或者使用 [Sumatra PDF](https://www.sumatrapdfreader.org/free-pdf-reader.html) 这一软件作为 PDF 的默认查看器，它不会锁定 PDF 文件，但是功能较少。
