@@ -8,6 +8,5 @@
 
 ## 目录
 
-[LaTeX 基本知识](LaTeX-基本知识)
-[Hello, LaTeX](Hello,-LaTeX)
-[开始毕业论文](开始毕业论文)
+1. [LaTeX 基本知识](LaTeX-基本知识)
+2. [开始毕业论文](开始毕业论文)
