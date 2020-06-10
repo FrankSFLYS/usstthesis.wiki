@@ -16,3 +16,5 @@ Hello, \LaTeX{}。你好，\LaTeX{}。
 
 ---
 **注意** 如果使用 Adobe Acrobat 或者福昕 Foxit Reader 等支持标注的软件打开 PDF 查看，修改内容编译之后可能会提示“Cannot write into pdf”等错误，这是因为此类软件会锁定 PDF 文件，导致无法写入，你可以在编译的时候关闭 PDF 软件，或者使用 [Sumatra PDF](https://www.sumatrapdfreader.org/free-pdf-reader.html) 这一软件作为 PDF 的默认查看器，它不会锁定 PDF 文件，但是功能较少。
+
+下一篇：[开始毕业论文](开始毕业论文)
